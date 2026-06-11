@@ -1,0 +1,15 @@
+{
+    "run_id": "20260611_200728",
+    "model": "gated_fusion",
+    "mode": "multimodal",
+    "best_score": 0.4962962962962963,
+    "best_epoch": 4,
+    "best_metrics": {
+        "accuracy": 0.4962962962962963,
+        "precision": 0.5247374688725295,
+        "recall": 0.4885653029630544,
+        "f1": 0.46557303243665016,
+        "balanced_accuracy": 0.4885653029630544
+    },
+    "best_model_path": "outputs/results/eurosat_resnet/20260611_200728/checkpoints/best_model.pt"
+}

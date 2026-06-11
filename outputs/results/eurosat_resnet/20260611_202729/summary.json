@@ -1,0 +1,15 @@
+{
+    "run_id": "20260611_202729",
+    "model": "vit",
+    "mode": "single_modal",
+    "best_score": 0.6840740740740741,
+    "best_epoch": 2,
+    "best_metrics": {
+        "accuracy": 0.6840740740740741,
+        "precision": 0.6905685489742687,
+        "recall": 0.687579727994547,
+        "f1": 0.6804349044795,
+        "balanced_accuracy": 0.687579727994547
+    },
+    "best_model_path": "outputs/results/eurosat_resnet/20260611_202729/checkpoints/best_model.pt"
+}

@@ -1,0 +1,74 @@
+{
+    "project": {
+        "name": "robust-multimodal-representation-learning",
+        "seed": 42
+    },
+    "experiment": {
+        "name": "eurosat_resnet",
+        "task": "classification",
+        "mode": "single_modal",
+        "metric": "val_acc",
+        "save_best_only": true,
+        "log_level": "INFO",
+        "group": "model_comparison_01"
+    },
+    "data": {
+        "eurosat": {
+            "path": "data/eurosat/2750",
+            "img_size": 64
+        },
+        "ecg": {
+            "path": "data/synthetic_ecg",
+            "seq_len": 256
+        },
+        "batch_size": 32,
+        "num_workers": 4
+    },
+    "model": {
+        "type": "resnet18",
+        "num_classes": 10,
+        "pretrained": false,
+        "gnn": {
+            "in_dim": 128,
+            "hidden_dim": 256
+        }
+    },
+    "fusion": {
+        "type": "gated",
+        "hidden_dim": 256,
+        "dropout": 0.3
+    },
+    "training": {
+        "epochs": 5,
+        "max_batches_per_epoch": 200,
+        "lr": 0.001,
+        "optimizer": "adam",
+        "weight_decay": 0.0001,
+        "scheduler": "cosine",
+        "device": "auto"
+    },
+    "evaluation": {
+        "metrics": [
+            "accuracy",
+            "f1",
+            "precision",
+            "recall",
+            "roc_auc"
+        ],
+        "robustness": true,
+        "visualization": true
+    },
+    "robustness": {
+        "sensor_noise_std": 0.1,
+        "gaussian_blur_prob": 0.3,
+        "channel_drop_prob": 0.2,
+        "modality_dropout_prob": 0.3
+    },
+    "logging": {
+        "base_dir": "outputs",
+        "logs_dir": "outputs/logs",
+        "checkpoints_dir": "outputs/results",
+        "figures_dir": "outputs/results",
+        "results_dir": "outputs/results"
+    }
+}

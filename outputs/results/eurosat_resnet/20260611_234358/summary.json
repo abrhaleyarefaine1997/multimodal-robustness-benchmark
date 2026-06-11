@@ -1,0 +1,15 @@
+{
+    "run_id": "20260611_234358",
+    "model": "resnet18",
+    "mode": "single_modal",
+    "best_score": 0.7218518518518519,
+    "best_epoch": 4,
+    "best_metrics": {
+        "accuracy": 0.7218518518518519,
+        "precision": 0.7344628105866942,
+        "recall": 0.7144688449598601,
+        "f1": 0.7086584924791485,
+        "balanced_accuracy": 0.7144688449598601
+    },
+    "best_model_path": "outputs/results/eurosat_resnet/20260611_234358/checkpoints/best_model.pt"
+}
